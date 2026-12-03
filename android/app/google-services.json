@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "360496566197",
+    "project_id": "ble-booth-dev",
+    "storage_bucket": "ble-booth-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360496566197:android:11a731bb6a2ca85c3713fc",
+        "android_client_info": {
+          "package_name": "com.expo.expo_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "360496566197-5ijmk87uk7ilvgkmuedg8t714htdlot5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_1U7eG30hQJRnEXl4aqyxV-eUY8cXnTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "360496566197-5ijmk87uk7ilvgkmuedg8t714htdlot5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360496566197:android:b11a6e6554e371b53713fc",
+        "android_client_info": {
+          "package_name": "com.expo.expo_visitor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "360496566197-5ijmk87uk7ilvgkmuedg8t714htdlot5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_1U7eG30hQJRnEXl4aqyxV-eUY8cXnTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "360496566197-5ijmk87uk7ilvgkmuedg8t714htdlot5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
